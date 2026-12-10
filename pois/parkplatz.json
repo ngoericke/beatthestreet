@@ -53,6 +53,7 @@
     { "name": "F - Nizza - Parking Ferber Bus", "category": "parkplatz", "lat": 43.67585, "lng": 7.22864, "note": "" },
     { "name": "F - Paris - Bercy Nähe", "category": "parkplatz", "lat": 48.82751, "lng": 2.39388, "note": "Einfahrt-Adresse: 3 Rue Escoffier, 94220 Charenton-le-Pont" },
     { "name": "F - Paris - Camping Paris Est", "category": "parkplatz", "lat": 48.82979, "lng": 2.47744, "note": "110 Bd des Alliés, 94500 Champigny-sur-Marne\nwww.campingchampigny.paris\n+33 1 43 97 43 97" },
+    { "name": "F - Paris - La Trabendo", "category": "parkplatz", "lat": 48.893033,  "lng": 2.394462, "note": "Einfahrt über Zenith Paris", "image": "fotos/parkplatz/latrabendo.jpg" },
     { "name": "F - Toulouse - Centre Routier de Fondeyre (€ Secure truck parking)", "category": "parkplatz", "lat": 43.6447, "lng": 1.42527, "note": "Av. de Fondeyre, 31200 Toulouse\napp.yourtravis.com" },
     
     { "name": "I - Genua - Genova Bus Parking", "category": "parkplatz", "lat": 44.41281, "lng": 8.87418, "note": "" },
