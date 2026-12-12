@@ -91,6 +91,7 @@
     
     { "name": "UK - Ashford - International Truck Stop", "category": "parkplatz", "lat": 51.1254, "lng": 0.90515, "note": "Waterbrook Park, Unit 14 Arrowhead Rd, Sevington, Ashford TN24 0FL\nwww.ashfordtruckstop.co.uk\n+44 1233 502919" },
     { "name": "UK - Birmingham - Brewery Street Coach Parking", "category": "parkplatz", "lat": 52.48982, "lng": -1.89371, "note": "Brewery Street Coach and Lorry Parking, Brewery St, Birmingham B6 4JB" },
+    { "name": "UK - Leeds - Bradford Truck Stop", "category": "parkplatz", "lat": 53.79377511135248, "lng": -1.7065110224390407, "note": "7, City Link Industrial Park, Phoenix Way, Bradford BD4 8JP\n\nReservieren unter: +44 1274 024108" },
     { "name": "NAUK - London - City Circle UK Ltd. Coach HireME", "category": "parkplatz", "lat": 51.50112, "lng": -0.42692, "note": "30 GBP Parken\n20 GBP Buswäsche\n\nWC & Dusche vorhanden. KEIN Strom! (ist noch in Arbeit - Stand 12/2023)\n\nParkplatz per Mail oder Telefon anfragen, da nur bedingt Parkmöglichkeit für Fremdlinge." },
     { "name": "UK - London - Novotel Hammersmith", "category": "parkplatz", "lat": 51.49223, "lng": -0.21977, "note": "" },
     { "name": "UK - London - O2 Coach Parking", "category": "parkplatz", "lat": 51.49714, "lng": 0.00585, "note": "" },
